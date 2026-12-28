@@ -22,4 +22,4 @@ log = { workspace = true }
 [target.'cfg(target_os = "macos")'.dependencies]
 # Finder double-click, Open With and Dock drops arrive as Apple events; PdfCraft's handler
 # (apps/pdfcraft/src/apple_events.rs, used as is) needs it. Same pin as apps/pdfcraft.
-fmv-macos-events = "=0.1.0"
+fmv-macos-events = "=0.2.0"
